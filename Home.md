@@ -13,7 +13,7 @@ require 'sqlite3'
 # This is a gem for interacting with sqlite3 databases. Here's the docs: http://rdoc.info/github/luislavena/sqlite3-ruby
 
 
-db = SQLite3::Database.new "wallb.db" 
+db = SQLite3::Database.new "wall.db" 
 # The argument you pass in should match the .db file that was created in 
 # your project directory when you ran the app.
 
@@ -67,9 +67,9 @@ As you can see, the `sqlite3` gem is pretty sweet! It lets you manipulate databa
 
 
 ### What's this DataMapper thing?!
-DataMapper is a tool that makes it easy to define [database schemas](https://github.com/codeunion/web-fundamentals/wiki/Glossary#schema-databases) and interact with them directly. 
+DataMapper is a tool that makes it easy to define [database schemas](https://github.com/codeunion/web-fundamentals/wiki/Glossary#schema-databases) and interact with them in ruby. 
 
-To familiarize yourself with Datamapper; I'd recommend:
+To familiarize yourself with Datamapper:
 
 * Start with the following code as `todo.rb`
 * Read the [datamapper getting started documentation](http://datamapper.org/getting-started.html)
