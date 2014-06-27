@@ -53,7 +53,7 @@ Good luck!
 ```
 require 'data_mapper'
 require 'sqlite3'
-DataMapper.setup(:default, "sqlite:scratch.db")
+DataMapper.setup(:default, "sqlite:todo.db")
 
 # Fill in your models here
 
