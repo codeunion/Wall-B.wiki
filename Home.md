@@ -69,7 +69,15 @@ As you can see, the `sqlite3` gem is pretty sweet! It lets you manipulate databa
 ### What's this DataMapper thing?!
 DataMapper is a tool that makes it easy to define [database schemas](https://github.com/codeunion/web-fundamentals/wiki/Glossary#schema-databases) and interact with them directly. 
 
-Start with the following `todo.rb`; then use the [datamapper getting started documentation](http://datamapper.org/getting-started.html) to create a "todo" database. Create a small ruby command line application for adding listing, adding, and deleting todos.
+To familiarize yourself with Datamapper; I'd recommend:
+
+* Start with the following code as `todo.rb`
+* Read the [datamapper getting started documentation](http://datamapper.org/getting-started.html)
+* Create a small ruby command line application with the following requirements:
+  * Create a todo
+  * List all todos
+  * Delete a todo
+
 
 Good luck!
 
@@ -83,5 +91,5 @@ DataMapper.setup(:default, "sqlite:todo.db")
 DataMapper.finalize
 DataMapper.auto_upgrade!
 
-#
+# Write the rest of your code here
 ```
