@@ -48,7 +48,7 @@ puts db.table_info('walls')
 # It's an array of column definitions! Now we know
 # what the `walls` table looks like
 
-p db.query('INSERT INTO walls (name, description, created_by) values ('Awesome peeps', 'Tell me, who is the awesome?', 'Zee')
+p db.query('INSERT INTO walls (title, description, created_by) values ('Awesome peeps', 'Tell me, who is the awesome?', 'Zee')
 # Cool, we just inserted some data! Notice the order of column names in
 # the first set of parenthesis matches the order of the values
 # in the second set of parenthesis.
