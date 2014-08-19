@@ -72,6 +72,9 @@ DataMapper is a tool that makes it easy to define [database schemas](https://git
 To familiarize yourself with Datamapper:
 
 * Start with the following code as `todo.rb`
+* Install the datamapper gem and the datamapper sqlite adapter:
+  * `gem install datamapper`
+  * `gem install dm-sqlite-adapter`
 * Read the [datamapper getting started documentation](http://datamapper.org/getting-started.html)
 * Create a small ruby command line application with the following requirements:
   * Create a todo
