@@ -1,10 +1,10 @@
 ## Wall-B; A Social Network for Parodies
 
-You've tangoed with twitter and sang with sinatra; now you get to disco with [databases](https://github.com/codeunion/web-fundamentals/wiki/Glossary#database). Almost every single web application is backed with some kind of database; and so is Wall-B!
+You've tangoed with twitter and sang with sinatra; now you get to disco with [databases](http://glossary.codeunion.io/database). Almost every single web application is backed with some kind of database; and so is Wall-B!
 
 
 ### What's this "Sqlite" thing?!
-Sqlite is a database program that stores the database in a single file on your computer. This database is interacted with using [SQL](https://github.com/codeunion/web-fundamentals/wiki/Glossary#sql-structured-query-language). 
+Sqlite is a database program that stores the database in a single file on your computer. This database is interacted with using [SQL](http://glossary.codeunion.io/sql). 
 
 Once you've created a few walls from the web interface; try creating a `scratch.rb` with the following:
 
@@ -67,7 +67,7 @@ As you can see, the `sqlite3` gem is pretty sweet! It lets you manipulate databa
 
 
 ### What's this DataMapper thing?!
-DataMapper is a tool that makes it easy to define [database schemas](https://github.com/codeunion/web-fundamentals/wiki/Glossary#schema-databases) and interact with them in ruby. 
+DataMapper is a tool that makes it easy to define [database schemas](http://glossary.codeunion.io/schema-databases) and interact with them in ruby. 
 
 To familiarize yourself with Datamapper:
 
