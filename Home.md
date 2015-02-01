@@ -8,7 +8,7 @@ Sqlite is a database program that stores the database in a single file on your c
 
 Once you've created a few walls from the web interface; try creating a `scratch.rb` with the following:
 
-```
+```ruby
 require 'sqlite3'
 # This is a gem for interacting with sqlite3 databases. Here's the docs: http://rdoc.info/github/luislavena/sqlite3-ruby
 
@@ -84,7 +84,7 @@ To familiarize yourself with Datamapper:
 
 Good luck!
 
-```
+```ruby
 require 'data_mapper'
 require 'sqlite3'
 DataMapper.setup(:default, "sqlite:todo.db")
